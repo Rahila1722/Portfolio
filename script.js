@@ -357,13 +357,6 @@
             'A website navigation bar enhanced with JavaScript and CSS hover effects. When a visitor moves the pointer over menu items such as Home or About, the text rises slightly to create a more interactive browsing experience.',
           tags: ['HTML5', 'CSS3', 'JavaScript'],
         },
-        {
-          badge: 'Project 04 • E-commerce website',
-          title: 'Shopease',
-          description:
-            'Its an E-commerce website where we can add different products, make different updates ',
-          tags: ['HTML5', 'CSS3', 'JavaScript'],
-        },
       ];
 
       const projectModal = document.getElementById('projectModal');
